@@ -10,9 +10,9 @@
     "primarySpecies": [
       "Sockeye"
     ],
-    "season": "2026",
+    "season": "2027",
     "source_url": "https://www.adfg.alaska.gov/index.cfm?adfg=commercialbyarea.bristolbay",
-    "fetched_at": "2026-12-31T14:49:16.051933+00:00"
+    "fetched_at": "2027-01-01T15:15:33.646914+00:00"
   },
   {
     "id": "southeast-alaska",
@@ -28,9 +28,9 @@
       "Coho",
       "Chinook"
     ],
-    "season": "2026",
+    "season": "2027",
     "source_url": "https://www.adfg.alaska.gov/index.cfm?adfg=commercialbyarea.se",
-    "fetched_at": "2026-12-31T14:49:16.051933+00:00"
+    "fetched_at": "2027-01-01T15:15:33.646914+00:00"
   },
   {
     "id": "prince-william-sound",
@@ -45,9 +45,9 @@
       "Pink",
       "Chinook"
     ],
-    "season": "2026",
+    "season": "2027",
     "source_url": "https://www.adfg.alaska.gov/index.cfm?adfg=commercialbyarea.pwscopper",
-    "fetched_at": "2026-12-31T14:49:16.051933+00:00"
+    "fetched_at": "2027-01-01T15:15:33.646914+00:00"
   },
   {
     "id": "kodiak",
@@ -61,9 +61,9 @@
       "Pink",
       "Sockeye"
     ],
-    "season": "2026",
+    "season": "2027",
     "source_url": "https://www.adfg.alaska.gov/index.cfm?adfg=commercialbyarea.kodiak",
-    "fetched_at": "2026-12-31T14:49:16.051933+00:00"
+    "fetched_at": "2027-01-01T15:15:33.646914+00:00"
   },
   {
     "id": "area-m",
@@ -77,9 +77,9 @@
       "Sockeye",
       "Pink"
     ],
-    "season": "2026",
+    "season": "2027",
     "source_url": "https://www.adfg.alaska.gov/index.cfm?adfg=commercialbyarea.areaMpennAleut",
-    "fetched_at": "2026-12-31T14:49:16.051933+00:00"
+    "fetched_at": "2027-01-01T15:15:33.646914+00:00"
   },
   {
     "id": "cook-inlet",
@@ -93,9 +93,9 @@
       "Sockeye",
       "Pink"
     ],
-    "season": "2026",
+    "season": "2027",
     "source_url": "https://www.adfg.alaska.gov/index.cfm?adfg=commercialbyarea.upperCookInlet",
-    "fetched_at": "2026-12-31T14:49:16.051933+00:00"
+    "fetched_at": "2027-01-01T15:15:33.646914+00:00"
   },
   {
     "id": "chignik",
@@ -108,9 +108,9 @@
     "primarySpecies": [
       "Sockeye"
     ],
-    "season": "2026",
+    "season": "2027",
     "source_url": "https://www.adfg.alaska.gov/index.cfm?adfg=commercialbyarea.chignik",
-    "fetched_at": "2026-12-31T14:49:16.051933+00:00"
+    "fetched_at": "2027-01-01T15:15:33.646914+00:00"
   },
   {
     "id": "norton-sound-kotzebue",
@@ -123,8 +123,8 @@
     "primarySpecies": [
       "Chum"
     ],
-    "season": "2026",
+    "season": "2027",
     "source_url": "https://www.adfg.alaska.gov/index.cfm?adfg=commercialbyarea.nortonSound",
-    "fetched_at": "2026-12-31T14:49:16.051933+00:00"
+    "fetched_at": "2027-01-01T15:15:33.646914+00:00"
   }
 ]
